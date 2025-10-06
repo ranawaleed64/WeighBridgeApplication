@@ -1,0 +1,657 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="ArrDate" xml:space="preserve">
+    <value>Arrival Date</value>
+  </data>
+  <data name="ArrTime" xml:space="preserve">
+    <value>Arrival Time</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="DisDate" xml:space="preserve">
+    <value>Discharge Date</value>
+  </data>
+  <data name="DisTime" xml:space="preserve">
+    <value>Discharge Time</value>
+  </data>
+  <data name="DocDate" xml:space="preserve">
+    <value>Doc Date</value>
+  </data>
+  <data name="DocNo" xml:space="preserve">
+    <value>Doc No</value>
+  </data>
+  <data name="DriverName" xml:space="preserve">
+    <value>Driver Name</value>
+  </data>
+  <data name="DriverNameMsg" xml:space="preserve">
+    <value>Driver Name is not Entered</value>
+  </data>
+  <data name="GetWeight" xml:space="preserve">
+    <value>Get Weight</value>
+  </data>
+  <data name="GrossWeight" xml:space="preserve">
+    <value>Gross Weight</value>
+  </data>
+  <data name="GrossWeightMsg" xml:space="preserve">
+    <value>Gross Weight(KG) should be greater zero</value>
+  </data>
+  <data name="ItemCode" xml:space="preserve">
+    <value>Item Code</value>
+  </data>
+  <data name="ItemName" xml:space="preserve">
+    <value>Item Name</value>
+  </data>
+  <data name="NetWeight" xml:space="preserve">
+    <value>Net Weight</value>
+  </data>
+  <data name="PODate" xml:space="preserve">
+    <value>PO Date</value>
+  </data>
+  <data name="PONo" xml:space="preserve">
+    <value>PO No</value>
+  </data>
+  <data name="PONoMsg" xml:space="preserve">
+    <value>PO No is not Entered</value>
+  </data>
+  <data name="POQty" xml:space="preserve">
+    <value>PO Qty</value>
+  </data>
+  <data name="PORemainingQty" xml:space="preserve">
+    <value>PO Remaining Qty</value>
+  </data>
+  <data name="PostStatus" xml:space="preserve">
+    <value>Post Status</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Remarks" xml:space="preserve">
+    <value>Remarks</value>
+  </data>
+  <data name="Scale" xml:space="preserve">
+    <value>Scale</value>
+  </data>
+  <data name="ScaleSelection" xml:space="preserve">
+    <value>Scale Selection</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="SearchBy" xml:space="preserve">
+    <value>Search By</value>
+  </data>
+  <data name="ShowAll" xml:space="preserve">
+    <value>Show All</value>
+  </data>
+  <data name="SRNo" xml:space="preserve">
+    <value>SR #</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusRemarks" xml:space="preserve">
+    <value>Status Remarks</value>
+  </data>
+  <data name="TareWeight" xml:space="preserve">
+    <value>Tare Weight</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="Vehicle" xml:space="preserve">
+    <value>Vehicle</value>
+  </data>
+  <data name="VehicleNo" xml:space="preserve">
+    <value>Vehicle No</value>
+  </data>
+  <data name="VehicleNoMsg" xml:space="preserve">
+    <value>Vehicle No is not Entered</value>
+  </data>
+  <data name="VendorCode" xml:space="preserve">
+    <value>Vendor Code</value>
+  </data>
+  <data name="VendorDate" xml:space="preserve">
+    <value>Vendor  Date</value>
+  </data>
+  <data name="VendorName" xml:space="preserve">
+    <value>Vendor Name</value>
+  </data>
+  <data name="VendorQty" xml:space="preserve">
+    <value>Vendor Qty</value>
+  </data>
+  <data name="WhsCode" xml:space="preserve">
+    <value>Whs Code</value>
+  </data>
+  <data name="WhsName" xml:space="preserve">
+    <value>WhsName</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="LineNo" xml:space="preserve">
+    <value>Line #</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>&amp;Password</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>&amp;User ID</value>
+  </data>
+  <data name="UserCodeMsg" xml:space="preserve">
+    <value>User Code is not Entered</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>User Name</value>
+  </data>
+  <data name="AuthorizationRole" xml:space="preserve">
+    <value>Authorization Role</value>
+  </data>
+  <data name="Branch" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="UserCode" xml:space="preserve">
+    <value>User Code</value>
+  </data>
+  <data name="UserNameMsg" xml:space="preserve">
+    <value>User Name cannot be blank</value>
+  </data>
+  <data name="WBSetting" xml:space="preserve">
+    <value>WB Setting</value>
+  </data>
+  <data name="CustCode" xml:space="preserve">
+    <value>Customer Code</value>
+  </data>
+  <data name="CustName" xml:space="preserve">
+    <value>Customer Name</value>
+  </data>
+  <data name="LoadDate" xml:space="preserve">
+    <value>Loading Date</value>
+  </data>
+  <data name="LoadTime" xml:space="preserve">
+    <value>Loading Time</value>
+  </data>
+  <data name="SORemainingQty" xml:space="preserve">
+    <value>SO Remaining Qty</value>
+  </data>
+  <data name="SODate" xml:space="preserve">
+    <value>SO Date</value>
+  </data>
+  <data name="SONo" xml:space="preserve">
+    <value>SO #</value>
+  </data>
+  <data name="SOQty" xml:space="preserve">
+    <value>SO Quantity</value>
+  </data>
+  <data name="WeighBridgeLocation" xml:space="preserve">
+    <value>Weigh-Bridge Location</value>
+  </data>
+  <data name="SONoMsg" xml:space="preserve">
+    <value>SO No is not Entered</value>
+  </data>
+  <data name="TareWeightMsg" xml:space="preserve">
+    <value>Tare Weight(KG) should be greater zero</value>
+  </data>
+  <data name="BaudRate" xml:space="preserve">
+    <value>Baud Rate</value>
+  </data>
+  <data name="COMPORT" xml:space="preserve">
+    <value>COM Port</value>
+  </data>
+  <data name="DataBits" xml:space="preserve">
+    <value>Data Bits</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Length</value>
+  </data>
+  <data name="Parity" xml:space="preserve">
+    <value>Parity</value>
+  </data>
+  <data name="StartChar" xml:space="preserve">
+    <value>Start Char</value>
+  </data>
+  <data name="StopBit" xml:space="preserve">
+    <value>Stop Bit</value>
+  </data>
+  <data name="WeighBridgeLocationMsg" xml:space="preserve">
+    <value>WB Location in not Entered</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>Module</value>
+  </data>
+  <data name="Administration" xml:space="preserve">
+    <value>Administration</value>
+  </data>
+  <data name="Authorization" xml:space="preserve">
+    <value>Authorization</value>
+  </data>
+  <data name="Delivery" xml:space="preserve">
+    <value>Delivery</value>
+  </data>
+  <data name="GoodsIssue" xml:space="preserve">
+    <value>Goods Issue</value>
+  </data>
+  <data name="GoodsReceipt" xml:space="preserve">
+    <value>Goods Receipt</value>
+  </data>
+  <data name="GoodsReceiptPO" xml:space="preserve">
+    <value>Raw Material</value>
+  </data>
+  <data name="GoodsReturn" xml:space="preserve">
+    <value>Goods Return</value>
+  </data>
+  <data name="Inventory" xml:space="preserve">
+    <value>Inventory</value>
+  </data>
+  <data name="InventoryTransfer" xml:space="preserve">
+    <value>Goods Transfer</value>
+  </data>
+  <data name="PurchaseAP" xml:space="preserve">
+    <value>Purchase-AP</value>
+  </data>
+  <data name="Return" xml:space="preserve">
+    <value>Return</value>
+  </data>
+  <data name="SaleAR" xml:space="preserve">
+    <value>Sale-AR</value>
+  </data>
+  <data name="SalesReturn" xml:space="preserve">
+    <value>Sales Return</value>
+  </data>
+  <data name="Setup" xml:space="preserve">
+    <value>Setup</value>
+  </data>
+  <data name="WBCOMMsg" xml:space="preserve">
+    <value>Both COM ports are same</value>
+  </data>
+  <data name="WBLocationName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="WBScaleMsg" xml:space="preserve">
+    <value>Both Scales Number are same</value>
+  </data>
+  <data name="Weighbridge" xml:space="preserve">
+    <value>Weighbridge</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="RecordAddMsg" xml:space="preserve">
+    <value>Record Successfully Add</value>
+  </data>
+  <data name="SAPNo" xml:space="preserve">
+    <value>SAP No</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>&amp;Language</value>
+  </data>
+  <data name="GRPODate" xml:space="preserve">
+    <value>GRPO Date</value>
+  </data>
+  <data name="GRPONo" xml:space="preserve">
+    <value>GRPO No</value>
+  </data>
+  <data name="GRPOQty" xml:space="preserve">
+    <value>GRPO Qty</value>
+  </data>
+  <data name="GRPORemainingQty" xml:space="preserve">
+    <value>GRPO Remaining Qty</value>
+  </data>
+  <data name="CreatedBy" xml:space="preserve">
+    <value>Created By</value>
+  </data>
+  <data name="DeliveryDate" xml:space="preserve">
+    <value>Delivery Date</value>
+  </data>
+  <data name="DeliveryNo" xml:space="preserve">
+    <value>Delivery No</value>
+  </data>
+  <data name="DeliveryQty" xml:space="preserve">
+    <value>Delivery Qty</value>
+  </data>
+  <data name="DeliveryRemainingQty" xml:space="preserve">
+    <value>Delivery Remaining Qty</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="PostError" xml:space="preserve">
+    <value>No data to Post</value>
+  </data>
+  <data name="BatchNo" xml:space="preserve">
+    <value>Batch No</value>
+  </data>
+  <data name="ItemList" xml:space="preserve">
+    <value>Item List</value>
+  </data>
+  <data name="CardCode" xml:space="preserve">
+    <value>Card Code</value>
+  </data>
+  <data name="CardName" xml:space="preserve">
+    <value>Card Name</value>
+  </data>
+  <data name="AlreadyExist" xml:space="preserve">
+    <value>Record already exists</value>
+  </data>
+  <data name="WBSummary" xml:space="preserve">
+    <value>Weighbride Summary Report</value>
+  </data>
+  <data name="Station" xml:space="preserve">
+    <value>Station</value>
+  </data>
+  <data name="WhsCodeMsg" xml:space="preserve">
+    <value>Warehouse code is not Entered</value>
+  </data>
+  <data name="POList" xml:space="preserve">
+    <value>PO List</value>
+  </data>
+  <data name="GRPOList" xml:space="preserve">
+    <value>GRPO List</value>
+  </data>
+  <data name="DELList" xml:space="preserve">
+    <value>Delivery List</value>
+  </data>
+  <data name="SOList" xml:space="preserve">
+    <value>SO List</value>
+  </data>
+  <data name="DeliveryReport" xml:space="preserve">
+    <value>Delivery Report</value>
+  </data>
+  <data name="IssuePost" xml:space="preserve">
+    <value>Issue Post 2 SAP</value>
+  </data>
+  <data name="PostDelivery" xml:space="preserve">
+    <value>Post Delivery To SAP</value>
+  </data>
+  <data name="PostGoodsReturn" xml:space="preserve">
+    <value>Post Return To SAP</value>
+  </data>
+  <data name="PostGRPO" xml:space="preserve">
+    <value>Raw Material Post</value>
+  </data>
+  <data name="PostReturn" xml:space="preserve">
+    <value>Post Return To SAP</value>
+  </data>
+  <data name="ReceiptPost" xml:space="preserve">
+    <value>Receipt Post 2 SAP</value>
+  </data>
+  <data name="ReceivingReport" xml:space="preserve">
+    <value>Receiving Report</value>
+  </data>
+  <data name="SAPDetail" xml:space="preserve">
+    <value>SAP Detail</value>
+  </data>
+  <data name="TransferPost" xml:space="preserve">
+    <value>Transfer Post 2 SAP</value>
+  </data>
+  <data name="UploadReport" xml:space="preserve">
+    <value>Upload Report</value>
+  </data>
+  <data name="ViewReport" xml:space="preserve">
+    <value>View Report</value>
+  </data>
+  <data name="OpenMsg" xml:space="preserve">
+    <value>You are not allowed to Open this Form</value>
+  </data>
+  <data name="Report" xml:space="preserve">
+    <value>Report</value>
+  </data>
+  <data name="SelectionGrid" xml:space="preserve">
+    <value>Selection Grid</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="FromDate" xml:space="preserve">
+    <value>From Date</value>
+  </data>
+  <data name="ToDate" xml:space="preserve">
+    <value>To Date</value>
+  </data>
+  <data name="LogOff" xml:space="preserve">
+    <value>Log Off</value>
+  </data>
+  <data name="CustRef" xml:space="preserve">
+    <value>Customer Ref.</value>
+  </data>
+  <data name="Sure" xml:space="preserve">
+    <value>Sure you wan to delete this record</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Contains" xml:space="preserve">
+    <value>Contains</value>
+  </data>
+  <data name="EndsWith" xml:space="preserve">
+    <value>Ends With</value>
+  </data>
+  <data name="EqualTo" xml:space="preserve">
+    <value>Equal To</value>
+  </data>
+  <data name="StartsWith" xml:space="preserve">
+    <value>Starts With</value>
+  </data>
+  <data name="QtyDiff" xml:space="preserve">
+    <value>Qty Difference</value>
+  </data>
+  <data name="DateFrom" xml:space="preserve">
+    <value>Date From</value>
+  </data>
+  <data name="DateTo" xml:space="preserve">
+    <value>Date To</value>
+  </data>
+  <data name="DeleteTempVend" xml:space="preserve">
+    <value>Delete Temp Vendor Data</value>
+  </data>
+  <data name="NoDataToDelete" xml:space="preserve">
+    <value>There is no data to delete</value>
+  </data>
+  <data name="SureDeleteTempVend" xml:space="preserve">
+    <value>Sure you want to delete unposted data of temp vendor</value>
+  </data>
+  <data name="Density" xml:space="preserve">
+    <value>Density</value>
+  </data>
+  <data name="PostWeight" xml:space="preserve">
+    <value>SAP Posted Weight</value>
+  </data>
+  <data name="LeftScale" xml:space="preserve">
+    <value>Left Scale</value>
+  </data>
+  <data name="RightScale" xml:space="preserve">
+    <value>Right Scale</value>
+  </data>
+  <data name="DensityMsg" xml:space="preserve">
+    <value>Density Should not be equal to 1</value>
+  </data>
+  <data name="DensityMsg1" xml:space="preserve">
+    <value>Density Should be equal to 1</value>
+  </data>
+  <data name="ShowLiters" xml:space="preserve">
+    <value>Show Liters?</value>
+  </data>
+  <data name="ClearAll" xml:space="preserve">
+    <value>Clear All</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Select All</value>
+  </data>
+  <data name="Density4" xml:space="preserve">
+    <value>Density should not be greater than 0.4</value>
+  </data>
+  <data name="DensityLess1" xml:space="preserve">
+    <value>Density should be less than 1</value>
+  </data>
+  <data name="DensityZero" xml:space="preserve">
+    <value>Density should not be equal to zeor</value>
+  </data>
+  <data name="GRPOMsg" xml:space="preserve">
+    <value>GRPO No is not Entered</value>
+  </data>
+  <data name="FarmerisDriver" xml:space="preserve">
+    <value>Farmer is Driver</value>
+  </data>
+  <data name="CustomFee" xml:space="preserve">
+    <value>Custom Fee</value>
+  </data>
+  <data name="DriverAdd" xml:space="preserve">
+    <value>Driver Address</value>
+  </data>
+  <data name="DriverCNIC" xml:space="preserve">
+    <value>Driver ID</value>
+  </data>
+  <data name="DriverTel" xml:space="preserve">
+    <value>Driver Tel</value>
+  </data>
+  <data name="LoadedTon" xml:space="preserve">
+    <value>Loaded Ton</value>
+  </data>
+  <data name="ManifestNo" xml:space="preserve">
+    <value>Manifest No</value>
+  </data>
+  <data name="PerTonLog" xml:space="preserve">
+    <value>Per Ton Log</value>
+  </data>
+  <data name="TestFee" xml:space="preserve">
+    <value>Test Fee</value>
+  </data>
+  <data name="TestInvNo" xml:space="preserve">
+    <value>Test Invoice No</value>
+  </data>
+  <data name="TotalLog" xml:space="preserve">
+    <value>Total Log</value>
+  </data>
+  <data name="ManualGRPO" xml:space="preserve">
+    <value>Direct Weight Slip</value>
+  </data>
+</root>

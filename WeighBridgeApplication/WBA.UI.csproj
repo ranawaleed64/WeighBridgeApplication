@@ -1,0 +1,1022 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{47D4BA6B-81AB-4AE2-89D1-A3C05B338CCA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WeighBridgeApplication</RootNamespace>
+    <AssemblyName>WeighBridgeApplication</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>\\10.10.10.155\WBA\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
+    <WebPage>publish.htm</WebPage>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>C898E8102E87D532D3A7DB9E7AC31D30F1C72A97</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>WBA.UI_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmBPList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBPList.Designer.cs">
+      <DependentUpon>frmBPList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDeliveryItemList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDeliveryItemList.Designer.cs">
+      <DependentUpon>frmDeliveryItemList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDummy.cs" />
+    <Compile Include="frmItemsLis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmItemsLis.Designer.cs">
+      <DependentUpon>frmItemsLis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmChangeLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChangeLog.Designer.cs">
+      <DependentUpon>frmChangeLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmChangeLogDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChangeLogDetail.Designer.cs">
+      <DependentUpon>frmChangeLogDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBulkerSeals.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBulkerSeals.Designer.cs">
+      <DependentUpon>frmBulkerSeals.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsReceiptPO_MultiplePO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsReceiptPO_MultiplePO.Designer.cs">
+      <DependentUpon>frmGoodsReceiptPO_MultiplePO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGRPOList_MultiplePO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGRPOList_MultiplePO.Designer.cs">
+      <DependentUpon>frmGRPOList_MultiplePO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmItemSOList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmItemSOList.Designer.cs">
+      <DependentUpon>frmItemSOList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLoginDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLoginDetail.Designer.cs">
+      <DependentUpon>frmLoginDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDestination.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDestination.Designer.cs">
+      <DependentUpon>frmDestination.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPromotion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPromotion.Designer.cs">
+      <DependentUpon>frmPromotion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPromotionSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPromotionSelection.Designer.cs">
+      <DependentUpon>frmPromotionSelection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmVendorItemList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmVendorItemList.Designer.cs">
+      <DependentUpon>frmVendorItemList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPacker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPacker.Designer.cs">
+      <DependentUpon>frmPacker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTransportType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTransportType.Designer.cs">
+      <DependentUpon>frmTransportType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTolerance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTolerance.Designer.cs">
+      <DependentUpon>frmTolerance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmYardType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmYardType.Designer.cs">
+      <DependentUpon>frmYardType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReturnDAS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReturnDAS.Designer.cs">
+      <DependentUpon>frmReturnDAS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsReceiptPOManual.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsReceiptPOManual.Designer.cs">
+      <DependentUpon>frmGoodsReceiptPOManual.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGRPOListManual.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGRPOListManual.Designer.cs">
+      <DependentUpon>frmGRPOListManual.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmInventoryPost2SAP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInventoryPost2SAP.Designer.cs">
+      <DependentUpon>frmInventoryPost2SAP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmInvReportGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInvReportGrid.Designer.cs">
+      <DependentUpon>frmInvReportGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmParameterMaster.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmParameterMaster.Designer.cs">
+      <DependentUpon>frmParameterMaster.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmParameterSetup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmParameterSetup.Designer.cs">
+      <DependentUpon>frmParameterSetup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQualityControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQualityControl.Designer.cs">
+      <DependentUpon>frmQualityControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQualityForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQualityForm.Designer.cs">
+      <DependentUpon>frmQualityForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReturnsMultiItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReturnsMultiItem.Designer.cs">
+      <DependentUpon>frmReturnsMultiItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDeliveryMultiList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDeliveryMultiList.Designer.cs">
+      <DependentUpon>frmDeliveryMultiList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDeliveryMultiItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDeliveryMultiItem.Designer.cs">
+      <DependentUpon>frmDeliveryMultiItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsReturnMultiItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsReturnMultiItem.Designer.cs">
+      <DependentUpon>frmGoodsReturnMultiItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGRPOMultiList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGRPOMultiList.Designer.cs">
+      <DependentUpon>frmGRPOMultiList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGRPOMultiItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGRPOMultiItem.Designer.cs">
+      <DependentUpon>frmGRPOMultiItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsTransferList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsTransferList.Designer.cs">
+      <DependentUpon>frmGoodsTransferList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmInventoryTransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInventoryTransfer.Designer.cs">
+      <DependentUpon>frmInventoryTransfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsIssue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsIssue.Designer.cs">
+      <DependentUpon>frmGoodsIssue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsIssueList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsIssueList.Designer.cs">
+      <DependentUpon>frmGoodsIssueList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsReceiptList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsReceiptList.Designer.cs">
+      <DependentUpon>frmGoodsReceiptList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDeliveryPost2SAP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDeliveryPost2SAP.Designer.cs">
+      <DependentUpon>frmDeliveryPost2SAP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsReceipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsReceipt.Designer.cs">
+      <DependentUpon>frmGoodsReceipt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmBusinessPartner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmBusinessPartner.Designer.cs">
+      <DependentUpon>frmBusinessPartner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmItemList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmItemList.Designer.cs">
+      <DependentUpon>frmItemList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUpdateKey.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUpdateKey.Designer.cs">
+      <DependentUpon>frmUpdateKey.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUploadReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUploadReport.Designer.cs">
+      <DependentUpon>frmUploadReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUserLayoutSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUserLayoutSetting.Designer.cs">
+      <DependentUpon>frmUserLayoutSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUserRights.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUserRights.Designer.cs">
+      <DependentUpon>frmUserRights.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmViewReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmViewReport.Designer.cs">
+      <DependentUpon>frmViewReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmWBSummaryReportGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmWBSummaryReportGrid.Designer.cs">
+      <DependentUpon>frmWBSummaryReportGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSAPDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSAPDetail.Designer.cs">
+      <DependentUpon>frmSAPDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmWhsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmWhsList.Designer.cs">
+      <DependentUpon>frmWhsList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReceiptPost2SAP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReceiptPost2SAP.Designer.cs">
+      <DependentUpon>frmReceiptPost2SAP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReportGrid.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReportGrid.Designer.cs">
+      <DependentUpon>frmReportGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReturnsList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReturnsList.Designer.cs">
+      <DependentUpon>frmReturnsList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOpenDeliveryList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOpenDeliveryList.Designer.cs">
+      <DependentUpon>frmOpenDeliveryList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReturns.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReturns.Designer.cs">
+      <DependentUpon>frmReturns.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDelivery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDelivery.Designer.cs">
+      <DependentUpon>frmDelivery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmDeliveryList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmDeliveryList.Designer.cs">
+      <DependentUpon>frmDeliveryList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsReturn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsReturn.Designer.cs">
+      <DependentUpon>frmGoodsReturn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsReceiptPO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsReceiptPO.Designer.cs">
+      <DependentUpon>frmGoodsReceiptPO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGoodsReturnList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGoodsReturnList.Designer.cs">
+      <DependentUpon>frmGoodsReturnList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGRPOList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGRPOList.Designer.cs">
+      <DependentUpon>frmGRPOList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOpenGRPOList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOpenGRPOList.Designer.cs">
+      <DependentUpon>frmOpenGRPOList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOpenPOList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOpenPOList.Designer.cs">
+      <DependentUpon>frmOpenPOList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmOpenSOList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmOpenSOList.Designer.cs">
+      <DependentUpon>frmOpenSOList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUser.Designer.cs">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmWBSetup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmWBSetup.Designer.cs">
+      <DependentUpon>frmWBSetup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports\DeliveryDetailReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DeliveryDetailReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\DeliveryLayout.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DeliveryLayout.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\DeliveryLayout2.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DeliveryLayout2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\GoodsIssueDetailReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GoodsIssueDetailReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\GoodsReceiptDetailReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GoodsReceiptDetailReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\GoodsReturnDetailReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GoodsReturnDetailReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\GoodsReturnLayout.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GoodsReturnLayout.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\GoodsTransferDetailReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GoodsTransferDetailReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\GRPOLayout.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GRPOLayout.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\GRPOLayout2.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GRPOLayout2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\ReceivingDetailReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ReceivingDetailReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\ReturnDetailReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ReturnDetailReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\ReturnLayout.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ReturnLayout.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\WeighbridgeSummaryReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>WeighbridgeSummaryReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Resource.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resource.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Resource.tr-TR.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resource.tr-TR.resx</DependentUpon>
+    </Compile>
+    <Compile Include="frmWBAReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmWBAReports.Designer.cs">
+      <DependentUpon>frmWBAReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WBAReportsName.cs" />
+    <EmbeddedResource Include="frmBPList.resx">
+      <DependentUpon>frmBPList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDeliveryItemList.resx">
+      <DependentUpon>frmDeliveryItemList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmItemsLis.resx">
+      <DependentUpon>frmItemsLis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChangeLog.resx">
+      <DependentUpon>frmChangeLog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChangeLogDetail.resx">
+      <DependentUpon>frmChangeLogDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBulkerSeals.resx">
+      <DependentUpon>frmBulkerSeals.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceiptPO_MultiplePO.resx">
+      <DependentUpon>frmGoodsReceiptPO_MultiplePO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceiptPO_MultiplePO.tr-TR.resx">
+      <DependentUpon>frmGoodsReceiptPO_MultiplePO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGRPOList_MultiplePO.resx">
+      <DependentUpon>frmGRPOList_MultiplePO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmItemSOList.resx">
+      <DependentUpon>frmItemSOList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLoginDetail.resx">
+      <DependentUpon>frmLoginDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDestination.resx">
+      <DependentUpon>frmDestination.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPromotion.resx">
+      <DependentUpon>frmPromotion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPromotionSelection.resx">
+      <DependentUpon>frmPromotionSelection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmVendorItemList.resx">
+      <DependentUpon>frmVendorItemList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPacker.resx">
+      <DependentUpon>frmPacker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTransportType.resx">
+      <DependentUpon>frmTransportType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTolerance.resx">
+      <DependentUpon>frmTolerance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmYardType.resx">
+      <DependentUpon>frmYardType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReturnDAS.resx">
+      <DependentUpon>frmReturnDAS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceiptPOManual.resx">
+      <DependentUpon>frmGoodsReceiptPOManual.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceiptPOManual.tr-TR.resx">
+      <DependentUpon>frmGoodsReceiptPOManual.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGRPOListManual.resx">
+      <DependentUpon>frmGRPOListManual.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmInventoryPost2SAP.resx">
+      <DependentUpon>frmInventoryPost2SAP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmInvReportGrid.resx">
+      <DependentUpon>frmInvReportGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmParameterMaster.resx">
+      <DependentUpon>frmParameterMaster.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmParameterSetup.resx">
+      <DependentUpon>frmParameterSetup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQualityControl.resx">
+      <DependentUpon>frmQualityControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQualityForm.resx">
+      <DependentUpon>frmQualityForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReturnsMultiItem.resx">
+      <DependentUpon>frmReturnsMultiItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReturnsMultiItem.tr-TR.resx">
+      <DependentUpon>frmReturnsMultiItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDeliveryMultiList.resx">
+      <DependentUpon>frmDeliveryMultiList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDeliveryMultiItem.resx">
+      <DependentUpon>frmDeliveryMultiItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDeliveryMultiItem.tr-TR.resx">
+      <DependentUpon>frmDeliveryMultiItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReturnMultiItem.resx">
+      <DependentUpon>frmGoodsReturnMultiItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReturnMultiItem.tr-TR.resx">
+      <DependentUpon>frmGoodsReturnMultiItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGRPOMultiList.resx">
+      <DependentUpon>frmGRPOMultiList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGRPOMultiItem.resx">
+      <DependentUpon>frmGRPOMultiItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGRPOMultiItem.tr-TR.resx">
+      <DependentUpon>frmGRPOMultiItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsTransferList.resx">
+      <DependentUpon>frmGoodsTransferList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmInventoryTransfer.resx">
+      <DependentUpon>frmInventoryTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmInventoryTransfer.tr-TR.resx">
+      <DependentUpon>frmInventoryTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsIssue.resx">
+      <DependentUpon>frmGoodsIssue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsIssue.tr-TR.resx">
+      <DependentUpon>frmGoodsIssue.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsIssueList.resx">
+      <DependentUpon>frmGoodsIssueList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceiptList.resx">
+      <DependentUpon>frmGoodsReceiptList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDeliveryPost2SAP.resx">
+      <DependentUpon>frmDeliveryPost2SAP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceipt.resx">
+      <DependentUpon>frmGoodsReceipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceipt.tr-TR.resx">
+      <DependentUpon>frmGoodsReceipt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmBusinessPartner.resx">
+      <DependentUpon>frmBusinessPartner.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmItemList.resx">
+      <DependentUpon>frmItemList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUpdateKey.resx">
+      <DependentUpon>frmUpdateKey.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUploadReport.resx">
+      <DependentUpon>frmUploadReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUserLayoutSetting.resx">
+      <DependentUpon>frmUserLayoutSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUserRights.resx">
+      <DependentUpon>frmUserRights.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmViewReport.resx">
+      <DependentUpon>frmViewReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmWBSummaryReportGrid.resx">
+      <DependentUpon>frmWBSummaryReportGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSAPDetail.resx">
+      <DependentUpon>frmSAPDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmWhsList.resx">
+      <DependentUpon>frmWhsList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReceiptPost2SAP.resx">
+      <DependentUpon>frmReceiptPost2SAP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReportGrid.resx">
+      <DependentUpon>frmReportGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReturnsList.resx">
+      <DependentUpon>frmReturnsList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOpenDeliveryList.resx">
+      <DependentUpon>frmOpenDeliveryList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReturns.resx">
+      <DependentUpon>frmReturns.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDelivery.resx">
+      <DependentUpon>frmDelivery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmDeliveryList.resx">
+      <DependentUpon>frmDeliveryList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReturn.resx">
+      <DependentUpon>frmGoodsReturn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReturn.tr-TR.resx">
+      <DependentUpon>frmGoodsReturn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceiptPO.resx">
+      <DependentUpon>frmGoodsReceiptPO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReceiptPO.tr-TR.resx">
+      <DependentUpon>frmGoodsReceiptPO.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGoodsReturnList.resx">
+      <DependentUpon>frmGoodsReturnList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGRPOList.resx">
+      <DependentUpon>frmGRPOList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.tr-TR.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOpenGRPOList.resx">
+      <DependentUpon>frmOpenGRPOList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOpenPOList.resx">
+      <DependentUpon>frmOpenPOList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmOpenSOList.resx">
+      <DependentUpon>frmOpenSOList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUser.resx">
+      <DependentUpon>frmUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmWBSetup.resx">
+      <DependentUpon>frmWBSetup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Reports\DeliveryDetailReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DeliveryDetailReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\DeliveryLayout.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DeliveryLayout.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\DeliveryLayout2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DeliveryLayout2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\GoodsIssueDetailReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GoodsIssueDetailReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\GoodsReceiptDetailReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GoodsReceiptDetailReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\GoodsReturnDetailReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GoodsReturnDetailReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\GoodsReturnLayout.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GoodsReturnLayout.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\GoodsTransferDetailReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GoodsTransferDetailReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\GRPOLayout.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GRPOLayout.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\GRPOLayout2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>GRPOLayout2.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReceivingDetailReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ReceivingDetailReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReturnDetailReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ReturnDetailReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReturnLayout.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ReturnLayout.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\WeighbridgeSummaryReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>WeighbridgeSummaryReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resource.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resource.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resource.tr-TR.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resource.tr-TR.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmWBAReports.resx">
+      <DependentUpon>frmWBAReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="WBA.UI_TemporaryKey.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WBA.BEntities\WBA.BEntities.csproj">
+      <Project>{0CA39960-D006-4752-A8E1-9C31D86B2A82}</Project>
+      <Name>WBA.BEntities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WBA.Controller\WBA.Controller.csproj">
+      <Project>{DF671E40-11EC-481F-804F-8D9547E97DE9}</Project>
+      <Name>WBA.Controller</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WBS.DAL\WBS.DAL.csproj">
+      <Project>{23CF436C-BEC6-422C-898C-836DF2F46A80}</Project>
+      <Name>WBS.DAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CusLibraries\Interop.SAPbobsCOM.dll" />
+    <Content Include="CusLibraries\Interop.SAPbouiCOM.dll" />
+    <Content Include="Images\collapse.png" />
+    <Content Include="Images\Expand.png" />
+    <Content Include="Images\new.png" />
+    <None Include="Images\truck3.jpeg" />
+    <None Include="Images\truck2.jpeg" />
+    <None Include="Images\truck1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="SAPbobsCOM">
+      <Guid>{FC8030BE-F5D2-4B8E-8F92-44228FE30100}</Guid>
+      <VersionMajor>10</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

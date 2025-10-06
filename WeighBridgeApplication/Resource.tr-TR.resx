@@ -1,0 +1,627 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Add" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="ArrDate" xml:space="preserve">
+    <value>Varış Tarihi</value>
+  </data>
+  <data name="ArrTime" xml:space="preserve">
+    <value>Varış Zamanı</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>İptal etmek</value>
+  </data>
+  <data name="DisDate" xml:space="preserve">
+    <value>Tahliye Tarihi</value>
+  </data>
+  <data name="DisTime" xml:space="preserve">
+    <value>Deşarj Süresi</value>
+  </data>
+  <data name="DocDate" xml:space="preserve">
+    <value>Tarih</value>
+  </data>
+  <data name="DocNo" xml:space="preserve">
+    <value>Belge Numarası</value>
+  </data>
+  <data name="DriverName" xml:space="preserve">
+    <value>Sürücü adı</value>
+  </data>
+  <data name="DriverNameMsg" xml:space="preserve">
+    <value>Sürücü Adı Girilmemiş</value>
+  </data>
+  <data name="GetWeight" xml:space="preserve">
+    <value>Kilo Almak</value>
+  </data>
+  <data name="GrossWeight" xml:space="preserve">
+    <value>Brüt Ağırlık</value>
+  </data>
+  <data name="GrossWeightMsg" xml:space="preserve">
+    <value>Brüt Ağırlık (KG) sıfırdan büyük olmalıdır</value>
+  </data>
+  <data name="ItemCode" xml:space="preserve">
+    <value>Ürün Kodu</value>
+  </data>
+  <data name="ItemName" xml:space="preserve">
+    <value>Ürün Açıklaması</value>
+  </data>
+  <data name="NetWeight" xml:space="preserve">
+    <value>Net Ağırlığı</value>
+  </data>
+  <data name="PODate" xml:space="preserve">
+    <value>Po Tarihi</value>
+  </data>
+  <data name="PONo" xml:space="preserve">
+    <value>Satın alma emri</value>
+  </data>
+  <data name="PONoMsg" xml:space="preserve">
+    <value>PO No Girilmez</value>
+  </data>
+  <data name="POQty" xml:space="preserve">
+    <value>Po Miktarı</value>
+  </data>
+  <data name="PORemainingQty" xml:space="preserve">
+    <value>Po Kalan Miktar</value>
+  </data>
+  <data name="PostStatus" xml:space="preserve">
+    <value>Gönderi Durumu</value>
+  </data>
+  <data name="Quantity" xml:space="preserve">
+    <value>Miktar</value>
+  </data>
+  <data name="Remarks" xml:space="preserve">
+    <value>Uyarılar</value>
+  </data>
+  <data name="Scale" xml:space="preserve">
+    <value>Kantar</value>
+  </data>
+  <data name="ScaleSelection" xml:space="preserve">
+    <value>Seçimi Ölçekle</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Arama</value>
+  </data>
+  <data name="SearchBy" xml:space="preserve">
+    <value>Arama Ölçütü</value>
+  </data>
+  <data name="ShowAll" xml:space="preserve">
+    <value>Hepsini Göster ↓</value>
+  </data>
+  <data name="SRNo" xml:space="preserve">
+    <value>SR #</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="StatusRemarks" xml:space="preserve">
+    <value>Durum Açıklamalar</value>
+  </data>
+  <data name="TareWeight" xml:space="preserve">
+    <value>Dara Ağırlığı</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Güncelleme</value>
+  </data>
+  <data name="Vehicle" xml:space="preserve">
+    <value>Araç</value>
+  </data>
+  <data name="VehicleNo" xml:space="preserve">
+    <value>Araç Plaka Numarası</value>
+  </data>
+  <data name="VehicleNoMsg" xml:space="preserve">
+    <value>Araç No Girilmemiş</value>
+  </data>
+  <data name="VendorCode" xml:space="preserve">
+    <value>Satıcı Kodu</value>
+  </data>
+  <data name="VendorDate" xml:space="preserve">
+    <value>Satıcı Tarihi</value>
+  </data>
+  <data name="VendorName" xml:space="preserve">
+    <value>Satıcı Adi</value>
+  </data>
+  <data name="VendorQty" xml:space="preserve">
+    <value>Satıcı Miktarı</value>
+  </data>
+  <data name="WhsCode" xml:space="preserve">
+    <value>Depo Kodu</value>
+  </data>
+  <data name="WhsName" xml:space="preserve">
+    <value>Depo Adı</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>çıkış</value>
+  </data>
+  <data name="LineNo" xml:space="preserve">
+    <value>Hat #</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>Tamam mı</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>&amp;Parola</value>
+  </data>
+  <data name="UserID" xml:space="preserve">
+    <value>&amp;Kullanıcı kimliği</value>
+  </data>
+  <data name="AuthorizationRole" xml:space="preserve">
+    <value>Yetkilendirme Rolü</value>
+  </data>
+  <data name="Branch" xml:space="preserve">
+    <value>Şube</value>
+  </data>
+  <data name="UserCode" xml:space="preserve">
+    <value>Kullanıcı kimliği</value>
+  </data>
+  <data name="UserCodeMsg" xml:space="preserve">
+    <value>Kullanıcı Kodu Girilmedi</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>Kullanıcı adı</value>
+  </data>
+  <data name="UserNameMsg" xml:space="preserve">
+    <value>Kullanıcı adı boş bırakılamaz</value>
+  </data>
+  <data name="WBSetting" xml:space="preserve">
+    <value>WB Ayarı</value>
+  </data>
+  <data name="CustCode" xml:space="preserve">
+    <value>Müşteri kodu</value>
+  </data>
+  <data name="CustName" xml:space="preserve">
+    <value>Müşteri adı</value>
+  </data>
+  <data name="LoadDate" xml:space="preserve">
+    <value>Yükleme Tarihi</value>
+  </data>
+  <data name="LoadTime" xml:space="preserve">
+    <value>Yüklenme zamanı</value>
+  </data>
+  <data name="SODate" xml:space="preserve">
+    <value>SO Tarihi</value>
+  </data>
+  <data name="SONo" xml:space="preserve">
+    <value>Öyleyse Hayır</value>
+  </data>
+  <data name="SOQty" xml:space="preserve">
+    <value>SO Miktarı</value>
+  </data>
+  <data name="SORemainingQty" xml:space="preserve">
+    <value>SO Kalan Miktar</value>
+  </data>
+  <data name="WeighBridgeLocation" xml:space="preserve">
+    <value>Tartım Köprüsü Konumu</value>
+  </data>
+  <data name="SONoMsg" xml:space="preserve">
+    <value>SO Hayır Girilmez</value>
+  </data>
+  <data name="TareWeightMsg" xml:space="preserve">
+    <value>Dara Ağırlığı (KG) sıfırdan büyük olmalıdır</value>
+  </data>
+  <data name="BaudRate" xml:space="preserve">
+    <value>Baud Hızı</value>
+  </data>
+  <data name="COMPORT" xml:space="preserve">
+    <value>COM Bağlantı Noktası</value>
+  </data>
+  <data name="DataBits" xml:space="preserve">
+    <value>Veri bitleri</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Uzunluk</value>
+  </data>
+  <data name="Parity" xml:space="preserve">
+    <value>Parite</value>
+  </data>
+  <data name="StartChar" xml:space="preserve">
+    <value>Char Başlat</value>
+  </data>
+  <data name="StopBit" xml:space="preserve">
+    <value>Durdurma Biti</value>
+  </data>
+  <data name="WeighBridgeLocationMsg" xml:space="preserve">
+    <value>WB Konumu Girilmedi</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Dosya</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Yardım</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>Modül</value>
+  </data>
+  <data name="Administration" xml:space="preserve">
+    <value>yönetim</value>
+  </data>
+  <data name="Authorization" xml:space="preserve">
+    <value>yetki</value>
+  </data>
+  <data name="Delivery" xml:space="preserve">
+    <value>Teslimat</value>
+  </data>
+  <data name="GoodsIssue" xml:space="preserve">
+    <value>Mal sorunu</value>
+  </data>
+  <data name="GoodsReceipt" xml:space="preserve">
+    <value>Mal Girişi</value>
+  </data>
+  <data name="GoodsReceiptPO" xml:space="preserve">
+    <value>Satınalma siparişli mal girişi</value>
+  </data>
+  <data name="GoodsReturn" xml:space="preserve">
+    <value>Mal iadesi</value>
+  </data>
+  <data name="Inventory" xml:space="preserve">
+    <value>Envanter</value>
+  </data>
+  <data name="InventoryTransfer" xml:space="preserve">
+    <value>Mal Transferi</value>
+  </data>
+  <data name="PurchaseAP" xml:space="preserve">
+    <value>Satın Alma-AP</value>
+  </data>
+  <data name="Return" xml:space="preserve">
+    <value>Dönüş</value>
+  </data>
+  <data name="SaleAR" xml:space="preserve">
+    <value>Satılık-AR</value>
+  </data>
+  <data name="SalesReturn" xml:space="preserve">
+    <value>Satış İadesi</value>
+  </data>
+  <data name="Setup" xml:space="preserve">
+    <value>Kurulum</value>
+  </data>
+  <data name="WBCOMMsg" xml:space="preserve">
+    <value>Her iki COM bağlantı noktası aynı</value>
+  </data>
+  <data name="WBLocationName" xml:space="preserve">
+    <value>İsim Soyisim</value>
+  </data>
+  <data name="WBScaleMsg" xml:space="preserve">
+    <value>Her iki Ölçek Numarası aynı</value>
+  </data>
+  <data name="Weighbridge" xml:space="preserve">
+    <value>Kantar</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>Yazdır</value>
+  </data>
+  <data name="RecordAddMsg" xml:space="preserve">
+    <value>Kayıt Başarıyla Eklendi</value>
+  </data>
+  <data name="SAPNo" xml:space="preserve">
+    <value>SAP YOK</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>&amp;Dil</value>
+  </data>
+  <data name="GRPODate" xml:space="preserve">
+    <value>GRPODate</value>
+  </data>
+  <data name="GRPONo" xml:space="preserve">
+    <value>GRPONo</value>
+  </data>
+  <data name="GRPOQty" xml:space="preserve">
+    <value>GRPOQty</value>
+  </data>
+  <data name="GRPORemainingQty" xml:space="preserve">
+    <value>GRPORemainingQty</value>
+  </data>
+  <data name="DeliveryDate" xml:space="preserve">
+    <value>Teslimat Tarihi</value>
+  </data>
+  <data name="DeliveryNo" xml:space="preserve">
+    <value>Teslimat No</value>
+  </data>
+  <data name="DeliveryQty" xml:space="preserve">
+    <value>Teslimat Miktarı</value>
+  </data>
+  <data name="DeliveryRemainingQty" xml:space="preserve">
+    <value>Kalan Teslimat Miktarı</value>
+  </data>
+  <data name="CreatedBy" xml:space="preserve">
+    <value>KULLANICI</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Seçiniz</value>
+  </data>
+  <data name="PostError" xml:space="preserve">
+    <value>Gönderilecek veri yok</value>
+  </data>
+  <data name="BatchNo" xml:space="preserve">
+    <value>Seri No</value>
+  </data>
+  <data name="ItemList" xml:space="preserve">
+    <value>Eşya listesi</value>
+  </data>
+  <data name="CardCode" xml:space="preserve">
+    <value>Kart Kodu</value>
+  </data>
+  <data name="CardName" xml:space="preserve">
+    <value>Kart adı</value>
+  </data>
+  <data name="AlreadyExist" xml:space="preserve">
+    <value>Kayıt zaten var</value>
+  </data>
+  <data name="WBSummary" xml:space="preserve">
+    <value>Tartı Özet Raporu</value>
+  </data>
+  <data name="Station" xml:space="preserve">
+    <value>Istasyon</value>
+  </data>
+  <data name="WhsCodeMsg" xml:space="preserve">
+    <value>Depo kodu girilmedi</value>
+  </data>
+  <data name="POList" xml:space="preserve">
+    <value>PO Listesi</value>
+  </data>
+  <data name="GRPOList" xml:space="preserve">
+    <value>GRPO Listesi</value>
+  </data>
+  <data name="DELList" xml:space="preserve">
+    <value>Teslimat Listesi</value>
+  </data>
+  <data name="SOList" xml:space="preserve">
+    <value>SO Listesi</value>
+  </data>
+  <data name="DeliveryReport" xml:space="preserve">
+    <value>Teslimat Raporu</value>
+  </data>
+  <data name="IssuePost" xml:space="preserve">
+    <value>Gönderim Postası 2 SAP</value>
+  </data>
+  <data name="PostDelivery" xml:space="preserve">
+    <value>Teslimat Sonrası 2 SAP</value>
+  </data>
+  <data name="PostGoodsReturn" xml:space="preserve">
+    <value>İleti Mal Iadesi 2 SAP</value>
+  </data>
+  <data name="PostGRPO" xml:space="preserve">
+    <value>İleti GRPO 2 SAP</value>
+  </data>
+  <data name="PostReturn" xml:space="preserve">
+    <value>İade Sonrası 2 SAP</value>
+  </data>
+  <data name="ReceiptPost" xml:space="preserve">
+    <value>Makbuz Postası 2 SAP</value>
+  </data>
+  <data name="ReceivingReport" xml:space="preserve">
+    <value>Raporu gözden geçirmek</value>
+  </data>
+  <data name="SAPDetail" xml:space="preserve">
+    <value>SAP Ayrıntısı</value>
+  </data>
+  <data name="TransferPost" xml:space="preserve">
+    <value>Transfer Postası 2 SAP</value>
+  </data>
+  <data name="UploadReport" xml:space="preserve">
+    <value>Rapor Yükle</value>
+  </data>
+  <data name="ViewReport" xml:space="preserve">
+    <value>Raporu Görüntüle</value>
+  </data>
+  <data name="OpenMsg" xml:space="preserve">
+    <value>Bu Formu Açmanıza İzin Verilmiyor</value>
+  </data>
+  <data name="Report" xml:space="preserve">
+    <value>Bildiri</value>
+  </data>
+  <data name="SelectionGrid" xml:space="preserve">
+    <value>Seçim Izgarası</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="FromDate" xml:space="preserve">
+    <value>Itibaren Tarih</value>
+  </data>
+  <data name="ToDate" xml:space="preserve">
+    <value>Icin Tarih</value>
+  </data>
+  <data name="LogOff" xml:space="preserve">
+    <value>Oturumu Kapat</value>
+  </data>
+  <data name="CustRef" xml:space="preserve">
+    <value>Müşteri Referansı.</value>
+  </data>
+  <data name="Sure" xml:space="preserve">
+    <value>Bu kaydı silmek istediğinizden emin olun</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Silmek</value>
+  </data>
+  <data name="Contains" xml:space="preserve">
+    <value>içerir</value>
+  </data>
+  <data name="EndsWith" xml:space="preserve">
+    <value>ile biter</value>
+  </data>
+  <data name="EqualTo" xml:space="preserve">
+    <value>Eşittir</value>
+  </data>
+  <data name="StartsWith" xml:space="preserve">
+    <value>İle başlar</value>
+  </data>
+  <data name="QtyDiff" xml:space="preserve">
+    <value>Adet Farkı</value>
+  </data>
+  <data name="DateFrom" xml:space="preserve">
+    <value>Başlangıç ​​Tarihi</value>
+  </data>
+  <data name="DateTo" xml:space="preserve">
+    <value>Tarihi</value>
+  </data>
+  <data name="DeleteTempVend" xml:space="preserve">
+    <value>Geçici Satıcı Verilerini Sil</value>
+  </data>
+  <data name="NoDataToDelete" xml:space="preserve">
+    <value>Silinecek veri yok</value>
+  </data>
+  <data name="SureDeleteTempVend" xml:space="preserve">
+    <value>Geçici satıcının gönderilmemiş verilerini silmek istediğinizden emin olun</value>
+  </data>
+  <data name="Density" xml:space="preserve">
+    <value>Yoğunluk</value>
+  </data>
+  <data name="PostWeight" xml:space="preserve">
+    <value>SAP Gönderilen Ağırlık</value>
+  </data>
+  <data name="LeftScale" xml:space="preserve">
+    <value>Sol Ölçek</value>
+  </data>
+  <data name="RightScale" xml:space="preserve">
+    <value>Sağ Ölçek</value>
+  </data>
+  <data name="DensityMsg" xml:space="preserve">
+    <value>Yoğunluk 1'e eşit olmamalıdır</value>
+  </data>
+  <data name="DensityMsg1" xml:space="preserve">
+    <value>Yoğunluk 1'e eşit olmalıdır</value>
+  </data>
+  <data name="ShowLiters" xml:space="preserve">
+    <value>Litre Göster?</value>
+  </data>
+  <data name="ClearAll" xml:space="preserve">
+    <value>Hepsini temizle</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Hepsini seç</value>
+  </data>
+  <data name="Density4" xml:space="preserve">
+    <value>Yoğunluk 0,4'ten büyük olmamalıdır</value>
+  </data>
+  <data name="DensityLess1" xml:space="preserve">
+    <value>Yoğunluk 1'den az olmalıdır</value>
+  </data>
+  <data name="DensityZero" xml:space="preserve">
+    <value>Yoğunluk sıfıra eşit olmamalıdır</value>
+  </data>
+  <data name="GRPOMsg" xml:space="preserve">
+    <value>GRPO No Girilmez</value>
+  </data>
+  <data name="FarmerisDriver" xml:space="preserve">
+    <value>Çiftçi Sürücüdür</value>
+  </data>
+  <data name="ManualGRPO" xml:space="preserve">
+    <value>Doğrudan Ağırlık Kaydırma</value>
+  </data>
+</root>
